@@ -43,29 +43,13 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
 
 ## 🌟 Featured Projects
 
-### 🚲 [Waar Is Mijn Fiets?](https://github.com/moraesvictor/waar-is-mijn-fiets)
-
-[![Map of Amsterdam with neighbourhoods coloured by bike and moped thefts](waar-is-mijn-fiets.png)](https://waar-is-mijn-fiets.moraesvictorgk.workers.dev)
-
-Where bikes and mopeds are stolen in Amsterdam, neighbourhood by neighbourhood, from Dutch police open data. Includes address search, a ranking, monthly trends since 2012 and a guide on what to do after a theft. Available in English and Dutch.
-
-**Built with:** React, TypeScript, Vite, MapLibre, Hono, DuckDB, Playwright, Cloudflare Workers
-
-[Live demo](https://waar-is-mijn-fiets.moraesvictorgk.workers.dev) · [Source code](https://github.com/moraesvictor/waar-is-mijn-fiets)
-
-### 🚗 [Vehicle theft map, São Paulo](https://github.com/moraesvictor/mapa-roubo-veiculos-sp)
-
-[![Map of São Paulo with significant concentration zones highlighted](mapa-roubo-veiculos-sp.png)](https://mapa-roubo-veiculos-sp.moraesvictorgk.workers.dev)
-
-Car and motorcycle robberies and thefts in São Paulo, from the state's public security open data. Highlights statistically significant concentration zones, compares vehicle models year over year and never exposes a single incident.
-
-**Built with:** React, TypeScript, MapLibre, H3, Hono, DuckDB, Zod, Storybook, Cloudflare Workers
-
-[Live demo](https://mapa-roubo-veiculos-sp.moraesvictorgk.workers.dev) · [Source code](https://github.com/moraesvictor/mapa-roubo-veiculos-sp)
-
-### More projects
-
 <p align="center">
+  <a href="https://github.com/moraesvictor/waar-is-mijn-fiets">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&cache_seconds=1800"/>
+  </a>
+  <a href="https://github.com/moraesvictor/mapa-roubo-veiculos-sp">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&cache_seconds=1800"/>
+  </a>
   <a href="https://github.com/moraesvictor/rickandmorty">
     <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&cache_seconds=1800"/>
   </a>
