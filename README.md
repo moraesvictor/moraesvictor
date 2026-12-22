@@ -45,19 +45,19 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
 
 <p align="center">
   <a href="https://github.com/moraesvictor/waar-is-mijn-fiets">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/mapa-roubo-veiculos-sp">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/rickandmorty">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/apollo-server">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/tech-challenge">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=tech-challenge&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=tech-challenge&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
 </p>
 
