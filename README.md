@@ -6,14 +6,14 @@
 <h1 align="center">Hi there! 👋 I'm Victor Moraes</h1>
 
 <p align="center">
-  <b>Software Engineer | Frontend Enthusiast | Problem Solver</b>
+  <b>Frontend Engineer | React, TypeScript and Developer Experience</b>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-Hey! I'm Victor, a Software Engineer at RD Station focused on frontend. I hold a postgraduate degree in Front End Engineering from FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
+Hey! I'm Victor, a Software Engineer at RD Station focused on frontend and developer experience (DevEx): making everyday work easier for other developers. I hold a postgraduate degree in Front End Engineering from FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
 
 Lately I've been turning public data into maps people can actually use, with React and TypeScript. I care about accessibility (WCAG 2.2), performance on phones and automated tests, and I try to say clearly what the data can and cannot tell.
 
@@ -42,31 +42,36 @@ Lately I've been turning public data into maps people can actually use, with Rea
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
 ![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?logo=cloudflareworkers&logoColor=white&style=flat-square)
 
-### 🎭 Paradigms
-- Functional Programming
-
 ---
 
 ## 🌟 Featured Projects
 
 <p align="center">
   <a href="https://github.com/moraesvictor/waar-is-mijn-fiets">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&description_lines_count=3&cache_seconds=1800" alt="Waar Is Mijn Fiets?: map of bike and moped theft in Amsterdam"/>
   </a>
   <a href="https://github.com/moraesvictor/mapa-roubo-veiculos-sp">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&description_lines_count=3&cache_seconds=1800" alt="Map of car and motorcycle robbery and theft in São Paulo"/>
   </a>
   <a href="https://github.com/moraesvictor/rickandmorty">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&description_lines_count=3&cache_seconds=1800" alt="Rick and Morty Explorer: characters and planets"/>
   </a>
   <a href="https://github.com/moraesvictor/apollo-server">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&description_lines_count=3&cache_seconds=1800" alt="GraphQL API built with Apollo Server"/>
   </a>
   <a href="https://github.com/moraesvictor/bytebank-finance">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=bytebank-finance&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=bytebank-finance&theme=radical&description_lines_count=3&cache_seconds=1800" alt="ByteBank Finance: personal finance web app"/>
+  </a>
+  <a href="https://github.com/moraesvictor/seniorease">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=seniorease&theme=radical&description_lines_count=3&cache_seconds=1800" alt="SeniorEase: digital accessibility platform for older adults"/>
   </a>
 </p>
 
+**Some results**
+
+- **Waar Is Mijn Fiets?** The mobile Lighthouse performance score of the map page went from 70 to 88 in a local test, and the site no longer waits for a sleeping server.
+- **Vehicle theft map, São Paulo.** Fewer than 5 records are never shown as an exact number, so no single case can be singled out. Accessibility score of 100 on every page in Lighthouse.
+- **Rick and Morty Explorer.** Rebuilt on Next.js 16, with unit, end-to-end and accessibility tests on every pull request.
 
 **See them live:** [Waar Is Mijn Fiets?](https://waar-is-mijn-fiets.moraesvictorgk.workers.dev) · [Vehicle theft map, São Paulo](https://mapa-roubo-veiculos-sp.moraesvictorgk.workers.dev) · [Rick and Morty Explorer](https://rickandmorty-ashy-nine.vercel.app)
 
@@ -74,16 +79,9 @@ Lately I've been turning public data into maps people can actually use, with Rea
 
 ---
 
-## 🎯 Hobbies & Interests
+## 🎯 Outside work
 
-- ⚽ Soccer (Goalkeeper)
-- 💻 Coding & Open Source
-- 🎮 Gaming
-- 🎸 Bass Playing
-- ✏️ Drawing
-- 🌍 Learning New Languages
-- 🥋 Martial Arts (Taekwondo & Karate)
-- ✈️ Traveling
+⚽ Goalkeeper · 🎸 Bass · 🥋 Taekwondo and karate · ✏️ Drawing · 🎮 Games · ✈️ Travel and new languages
 
 ---
 
