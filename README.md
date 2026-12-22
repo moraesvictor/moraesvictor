@@ -13,9 +13,9 @@
 
 ## 🚀 About Me
 
-Hey! I'm Victor, a 32-year-old Software Engineer at RD Station. I hold a postgraduate degree in Front End Engineering from FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
+Hey! I'm Victor, a Software Engineer at RD Station focused on frontend. I hold a postgraduate degree in Front End Engineering from FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
 
-My passion lies in crafting clean, scalable, and efficient web applications using modern technologies. I'm always exploring new trends and improving my skills to build high-quality software that solves real-world problems.
+Lately I've been turning public data into maps people can actually use, with React and TypeScript. I care about accessibility (WCAG 2.2), performance on phones and automated tests, and I try to say clearly what the data can and cannot tell.
 
 ---
 
@@ -35,6 +35,12 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=flat-square)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square)
+
+### 🧪 Testing & Delivery
+![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?logo=vitest&logoColor=white&style=flat-square)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?logo=cloudflareworkers&logoColor=white&style=flat-square)
 
 ### 🎭 Paradigms
 - Functional Programming
@@ -62,6 +68,8 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
 </p>
 
 
+**See them live:** [Waar Is Mijn Fiets?](https://waar-is-mijn-fiets.moraesvictorgk.workers.dev) · [Vehicle theft map, São Paulo](https://mapa-roubo-veiculos-sp.moraesvictorgk.workers.dev) · [Rick and Morty Explorer](https://rickandmorty-ashy-nine.vercel.app)
+
 [🔍 View more projects](https://github.com/moraesvictor?tab=repositories)
 
 ---
@@ -85,10 +93,7 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
   <a href="mailto:moraesvictorgk@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Gmail">
   </a>
-  <a href="https://wa.me/5511993030267?text=Hi%2C%20Victor!%20I%20found%20your%20profile%20interesting!">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="WhatsApp">
-  </a>
-  <a href="https://www.linkedin.com/in/victor-moraes-88b81b1b8/">
+  <a href="https://www.linkedin.com/in/moraesvictor/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn">
   </a>
 </p>
