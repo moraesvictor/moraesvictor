@@ -62,8 +62,8 @@ Lately I've been turning public data into maps people can actually use, with Rea
   <a href="https://github.com/moraesvictor/apollo-server">
     <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
-  <a href="https://github.com/moraesvictor/tech-challenge">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=tech-challenge&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+  <a href="https://github.com/moraesvictor/bytebank-finance">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=bytebank-finance&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
 </p>
 
