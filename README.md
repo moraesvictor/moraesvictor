@@ -93,9 +93,6 @@ Lately I've been turning public data into maps people can actually use, with Rea
   <a href="mailto:moraesvictorgk@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Gmail">
   </a>
-  <a href="https://wa.me/5511993030267?text=Hi%2C%20Victor!%20I%20found%20your%20profile%20interesting!">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="WhatsApp">
-  </a>
   <a href="https://www.linkedin.com/in/moraesvictor/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn">
   </a>
