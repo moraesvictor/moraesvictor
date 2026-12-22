@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-Hey! I'm Victor, a 32-year-old Software Engineer at RD Station. I'm currently pursuing a postgraduate degree at FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
+Hey! I'm Victor, a 32-year-old Software Engineer at RD Station. I hold a postgraduate degree in Front End Engineering from FIAP. I’m fluent in Portuguese, Italian, and English, having studied engineering for a year in the USA and spent three months in Italy.
 
 My passion lies in crafting clean, scalable, and efficient web applications using modern technologies. I'm always exploring new trends and improving my skills to build high-quality software that solves real-world problems.
 
@@ -44,14 +44,20 @@ My passion lies in crafting clean, scalable, and efficient web applications usin
 ## 🌟 Featured Projects
 
 <p align="center">
+  <a href="https://github.com/moraesvictor/waar-is-mijn-fiets">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=waar-is-mijn-fiets&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+  </a>
+  <a href="https://github.com/moraesvictor/mapa-roubo-veiculos-sp">
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=mapa-roubo-veiculos-sp&theme=radical&description_lines_count=3&cache_seconds=1800"/>
+  </a>
   <a href="https://github.com/moraesvictor/rickandmorty">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=rickandmorty&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/apollo-server">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=apollo-server&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
   <a href="https://github.com/moraesvictor/tech-challenge">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=tech-challenge&theme=radical&cache_seconds=1800"/>
+    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=moraesvictor&repo=tech-challenge&theme=radical&description_lines_count=3&cache_seconds=1800"/>
   </a>
 </p>
 
