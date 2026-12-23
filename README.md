@@ -9,6 +9,10 @@
   <b>Frontend Engineer | React, TypeScript and Developer Experience</b>
 </p>
 
+<p align="center">
+  <a href="https://moraesvictor.github.io"><b>See my portfolio: moraesvictor.github.io</b></a>
+</p>
+
 ---
 
 ## 🚀 About Me
@@ -93,6 +97,9 @@ Lately I've been turning public data into maps people can actually use, with Rea
   </a>
   <a href="https://www.linkedin.com/in/moraesvictor/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn">
+  </a>
+  <a href="https://moraesvictor.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-1B3F94?style=for-the-badge" alt="Portfolio">
   </a>
 </p>
 
